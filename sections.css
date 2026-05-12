@@ -1,0 +1,227 @@
+* {
+  margin: 0;
+  padding: 0;
+  -webkit-box-sizing: border-box;
+          box-sizing: border-box;
+}
+
+body {
+  font-family: 'Roboto', 'Montserrat', sans-serif;
+  background-color: #0a0f1e;
+  color: #f0f3fa;
+  line-height: 1.5;
+}
+
+.navbar {
+  background: rgba(8, 12, 24, 0.95);
+  -webkit-backdrop-filter: blur(12px);
+          backdrop-filter: blur(12px);
+  padding: 1rem 2rem;
+  position: -webkit-sticky;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-bottom: 1px solid #1f2a44;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-wrap: wrap;
+      flex-wrap: wrap;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  gap: 1rem;
+}
+
+.navbar .logo {
+  font-size: 1.8rem;
+  font-weight: 800;
+  background: linear-gradient(135deg, #fff, #f97316);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  cursor: pointer;
+}
+
+.navbar .nav-links {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  gap: 2rem;
+  -ms-flex-wrap: wrap;
+      flex-wrap: wrap;
+}
+
+.navbar .nav-links a {
+  color: #9ca3cf;
+  text-decoration: none;
+  font-size: 1rem;
+  font-weight: 600;
+  -webkit-transition: 0.2s;
+  transition: 0.2s;
+  padding: 0.5rem 0;
+  border-bottom: 2px solid transparent;
+}
+
+.navbar .nav-links a:hover, .navbar .nav-links a.active {
+  color: #f97316;
+  border-bottom-color: #f97316;
+}
+
+.page {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 2rem 2rem 4rem;
+}
+
+h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  background: linear-gradient(135deg, #fff, #f97316);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  font-weight: 700;
+  border-left: 5px solid #f97316;
+  padding-left: 1rem;
+}
+
+.filters {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-wrap: wrap;
+      flex-wrap: wrap;
+  gap: 1rem;
+  margin: 1.5rem 0 2rem;
+}
+
+.filters .filter-btn {
+  background: #1e253c;
+  border: none;
+  padding: 0.5rem 1.2rem;
+  border-radius: 40px;
+  color: white;
+  font-weight: 500;
+  cursor: pointer;
+  -webkit-transition: 0.2s;
+  transition: 0.2s;
+  font-family: inherit;
+}
+
+.filters .filter-btn.active-filter, .filters .filter-btn:hover {
+  background: #f97316;
+  color: #0b1120;
+}
+
+.sports-grid {
+  display: -ms-grid;
+  display: grid;
+  -ms-grid-columns: (minmax(320px, 1fr))[auto-fill];
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 1.8rem;
+  margin: 2rem 0;
+}
+
+.sport-card {
+  background: #12182b;
+  border-radius: 24px;
+  overflow: hidden;
+  -webkit-transition: all 0.3s;
+  transition: all 0.3s;
+  border: 1px solid #1f2a44;
+}
+
+.sport-card:hover {
+  -webkit-transform: translateY(-8px);
+          transform: translateY(-8px);
+  border-color: #f97316;
+}
+
+.sport-card .sport-image {
+  width: 100%;
+  height: 200px;
+  -o-object-fit: cover;
+     object-fit: cover;
+  background: linear-gradient(135deg, #1e2a3a, #0f172a);
+}
+
+.sport-card .sport-content {
+  padding: 1.5rem;
+}
+
+.sport-card .sport-content h3 {
+  font-size: 1.6rem;
+  color: #f97316;
+  margin-bottom: 0.8rem;
+}
+
+.sport-card .sport-content .sport-location {
+  color: #9ca3cf;
+  margin: 0.5rem 0;
+}
+
+.sport-card .sport-content .btn-detail {
+  background: transparent;
+  border: 1.5px solid #f97316;
+  color: #f97316;
+  padding: 0.6rem 1.2rem;
+  border-radius: 40px;
+  font-weight: 600;
+  cursor: pointer;
+  -webkit-transition: 0.2s;
+  transition: 0.2s;
+  margin-top: 1rem;
+  font-family: inherit;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.sport-card .sport-content .btn-detail:hover {
+  background: #f97316;
+  color: #0b1120;
+}
+
+footer {
+  text-align: center;
+  padding: 2rem;
+  border-top: 1px solid #1f2a44;
+  color: #9ca3cf;
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+    text-align: center;
+  }
+  .nav-links {
+    -webkit-box-pack: center;
+        -ms-flex-pack: center;
+            justify-content: center;
+  }
+  .page {
+    padding: 1rem;
+  }
+  h1 {
+    font-size: 1.8rem;
+  }
+  h2 {
+    font-size: 1.5rem;
+  }
+  .sports-grid {
+    -ms-grid-columns: 1fr;
+        grid-template-columns: 1fr;
+  }
+}
+/*# sourceMappingURL=sections.css.map */

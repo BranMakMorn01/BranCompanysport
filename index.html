@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BranCompany | Спортивный клуб в Беларуси</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">BRAN<span>COMPANY</span></div>
+        <div class="nav-links">
+            <a href="index.html" class="active">Главная</a>
+            <a href="sections.html">Секции</a>
+            <a href="about.html">О нас</a>
+            <a href="contacts.html">Контакты</a>
+        </div>
+    </nav>
+
+    <div class="page">
+        <h1>Где заняться спортом в Беларуси?</h1>
+        <div class="subhead">Секции для детей и взрослых. Экскурсии в детские клубы.</div>
+        
+        <div class="sports-grid" id="homeGrid"></div>
+
+        <h2>Спортивная база знаний</h2>
+        <div class="info-blocks">
+            <div class="info-card"><h4> Кубок</h4><p>Кубок — международное соревнование, объединяющее атлетов из разных стран. Профессиональные и любительские турниры, мультиспортивные фестивали.</p></div>
+            <div class="info-card"><h4> Спорт</h4><p>Деятельность, направленная на достижение результата. Физическая культура, подготовка, игровые дисциплины и здоровый образ жизни.</p></div>
+            <div class="info-card"><h4> Спортивное искусство</h4><p>Искусство, основанное на технике и хореографии: фитнес, танцевальный спорт, чирлидинг, эстетическая гимнастика.</p></div>
+            <div class="info-card"><h4> Спортивная медицина</h4><p>Наука о лечении, профилактике травм и восстановлении. Физическая реабилитация, питание и медицинский контроль.</p></div>
+        </div>
+    </div>
+
+    <div id="sportModal" class="modal">
+        <div class="modal-content">
+            <h3 id="modalTitle"></h3>
+            <p id="modalText"></p>
+            <button class="close-modal" onclick="closeModal()">Закрыть</button>
+        </div>
+    </div>в
+
+    <footer>
+        <p>© 2026 BranCompany — Спортивные секции по всей Беларуси. Здоровье, развитие, победы!</p>
+    </footer>
+
+    <script src="index.js"></script>
+</body>
+</html>

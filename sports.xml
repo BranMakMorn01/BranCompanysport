@@ -1,0 +1,311 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE sports SYSTEM "sports.dtd">
+
+<sports xmlns="http://www.brancompany.by/sports" version="1.0" date="2026-05-11">
+    
+    <category id="winter" name="Зимние виды спорта" icon="">
+        <sport id="biathlon" name="Биатлон">
+            <description>Спорт, сочетающий лыжную гонку со стрельбой из винтовки</description>
+            <clubs>
+                <club>
+                    <name>СОК «Стайки»</name>
+                    <city>Минская область</city>
+                    <address>д. Стайки</address>
+                    <phone>+375 (17) 555-12-34</phone>
+                    <description>Профессиональная база для биатлона и лыжных гонок. Современное оборудование, стрельбище.</description>
+                    <ageGroup>от 10 лет</ageGroup>
+                    <price>150 BYN/месяц</price>
+                </club>
+                <club>
+                    <name>Лыжно-биатлонный комплекс</name>
+                    <city>г. Гродно</city>
+                    <address>ул. Весенняя 15</address>
+                    <phone>+375 (152) 77-88-99</phone>
+                    <description>Тренировки для детей и взрослых. Есть прокат оборудования.</description>
+                    <ageGroup>от 8 лет</ageGroup>
+                    <price>120 BYN/месяц</price>
+                </club>
+                <club>
+                    <name>Центр олимпийской подготовки</name>
+                    <city>г. Брест</city>
+                    <address>ул. Спортивная 8</address>
+                    <phone>+375 (162) 44-55-66</phone>
+                    <description>Подготовка спортсменов высокого уровня. Набор в группы.</description>
+                    <ageGroup>от 12 лет</ageGroup>
+                    <price>200 BYN/месяц</price>
+                </club>
+            </clubs>
+        </sport>
+    </category>
+
+    <category id="summer" name="Летние виды спорта" icon="">
+        <sport id="swimming" name="Плавание">
+            <description>Вид спорта, заключающийся в преодолении вплавь различных дистанций</description>
+            <clubs>
+                <club>
+                    <name>Дворец водного спорта</name>
+                    <city>г. Минск</city>
+                    <address>пр. Победителей 105</address>
+                    <phone>+375 (17) 333-44-55</phone>
+                    <description>50-метровый бассейн, секции для всех возрастов.</description>
+                    <ageGroup>от 5 лет</ageGroup>
+                    <price>180 BYN/месяц</price>
+                </club>
+                <club>
+                    <name>Бассейн «Волна»</name>
+                    <city>г. Брест</city>
+                    <address>ул. Московская 120</address>
+                    <phone>+375 (162) 22-33-44</phone>
+                    <description>Обучение плаванию с нуля, аквааэробика.</description>
+                    <ageGroup>от 4 лет</ageGroup>
+                    <price>100 BYN/месяц</price>
+                </club>
+                <club>
+                    <name>СК «Торпедо»</name>
+                    <city>г. Могилев</city>
+                    <address>ул. Гагарина 45</address>
+                    <phone>+375 (222) 55-66-77</phone>
+                    <description>Детские группы, взрослые разряды.</description>
+                    <ageGroup>от 6 лет</ageGroup>
+                    <price>140 BYN/месяц</price>
+                </club>
+            </clubs>
+        </sport>
+        
+        <sport id="athletics" name="Атлетика">
+            <description>Легкая атлетика — королева спорта, включающая бег, прыжки и метания</description>
+            <clubs>
+                <club>
+                    <name>Стадион «Динамо»</name>
+                    <city>г. Минск</city>
+                    <address>ул. Кирова 8</address>
+                    <phone>+375 (17) 222-33-44</phone>
+                    <description>Беговые дорожки, прыжковые сектора, метание.</description>
+                    <ageGroup>от 7 лет</ageGroup>
+                    <price>100 BYN/месяц</price>
+                </club>
+                <club>
+                    <name>Легкоатлетический манеж</name>
+                    <city>г. Могилев</city>
+                    <address>ул. Витебская 12</address>
+                    <phone>+375 (222) 66-77-88</phone>
+                    <description>Круглогодичные тренировки.</description>
+                    <ageGroup>от 6 лет</ageGroup>
+                    <price>120 BYN/месяц</price>
+                </club>
+                <club>
+                    <name>ЦСК «Витебский»</name>
+                    <city>г. Витебск</city>
+                    <address>пр. Строителей 22</address>
+                    <phone>+375 (212) 77-88-99</phone>
+                    <description>Группы начальной подготовки.</description>
+                    <ageGroup>от 8 лет</ageGroup>
+                    <price>90 BYN/месяц</price>
+                </club>
+            </clubs>
+        </sport>
+        
+        <sport id="powerlifting" name="Пауэрлифтинг">
+            <description>Силовой вид спорта, включающий приседание, жим лежа и становую тягу</description>
+            <clubs>
+                <club>
+                    <name>Power Gym</name>
+                    <city>г. Минск</city>
+                    <address>ул. Тимирязева 65</address>
+                    <phone>+375 (29) 555-44-33</phone>
+                    <description>Тяжелая атлетика, пауэрлифтинг. Тренеры-мастера спорта.</description>
+                    <ageGroup>от 14 лет</ageGroup>
+                    <price>170 BYN/месяц</price>
+                </club>
+                <club>
+                    <name>Клуб «Атлант»</name>
+                    <city>г. Гродно</city>
+                    <address>ул. Калиновского 7</address>
+                    <phone>+375 (152) 88-99-00</phone>
+                    <description>Силовой тренинг, подготовка к соревнованиям.</description>
+                    <ageGroup>от 12 лет</ageGroup>
+                    <price>130 BYN/месяц</price>
+                </club>
+                <club>
+                    <name>Силовой центр</name>
+                    <city>г. Брест</city>
+                    <address>ул. Машерова 30</address>
+                    <phone>+375 (162) 99-00-11</phone>
+                    <description>Тренажерный зал, пауэрлифтинг.</description>
+                    <ageGroup>от 15 лет</ageGroup>
+                    <price>150 BYN/месяц</price>
+                </club>
+            </clubs>
+        </sport>
+    </category>
+
+    <category id="combat" name="Единоборства" icon="">
+        <sport id="karate" name="Кёкусинкай">
+            <description>Стиль карате, основанный Масутацу Оямой</description>
+            <clubs>
+                <club>
+                    <name>Шотокан центр</name>
+                    <city>г. Минск</city>
+                    <address>ул. Якуба Коласа 33</address>
+                    <phone>+375 (29) 555-44-33</phone>
+                    <description>Карате для детей от 4 лет и взрослых.</description>
+                    <ageGroup>от 4 лет</ageGroup>
+                    <price>130 BYN/месяц</price>
+                </club>
+                <club>
+                    <name>Кёкусинкай Гродно</name>
+                    <city>г. Гродно</city>
+                    <address>ул. Дзержинского 18</address>
+                    <phone>+375 (152) 66-77-88</phone>
+                    <description>Тренировки по карате, спарринги.</description>
+                    <ageGroup>от 6 лет</ageGroup>
+                    <price>110 BYN/месяц</price>
+                </club>
+                <club>
+                    <name>Клуб «Самурай»</name>
+                    <city>г. Барановичи</city>
+                    <address>ул. Фроленкова 5</address>
+                    <phone>+375 (163) 44-55-66</phone>
+                    <description>Набор в группы от 6 лет.</description>
+                    <ageGroup>от 6 лет</ageGroup>
+                    <price>100 BYN/месяц</price>
+                </club>
+            </clubs>
+        </sport>
+        
+        <sport id="boxing" name="Бокс">
+            <description>Контактный вид спорта, кулачный бой в специальных перчатках</description>
+            <clubs>
+                <club>
+                    <name>Дворец спорта</name>
+                    <city>г. Минск</city>
+                    <address>пр. Победителей 4</address>
+                    <phone>+375 (17) 333-22-11</phone>
+                    <description>Зал бокса, профессиональные тренеры.</description>
+                    <ageGroup>от 8 лет</ageGroup>
+                    <price>140 BYN/месяц</price>
+                </club>
+                <club>
+                    <name>Боксерский клуб «Ринг»</name>
+                    <city>г. Гомель</city>
+                    <address>ул. Речицкая 10</address>
+                    <phone>+375 (232) 77-88-99</phone>
+                    <description>Любительский и профессиональный бокс.</description>
+                    <ageGroup>от 10 лет</ageGroup>
+                    <price>120 BYN/месяц</price>
+                </club>
+                <club>
+                    <name>Академия бокса</name>
+                    <city>г. Витебск</city>
+                    <address>ул. Ленинградская 25</address>
+                    <phone>+375 (212) 88-99-00</phone>
+                    <description>Индивидуальный подход.</description>
+                    <ageGroup>от 7 лет</ageGroup>
+                    <price>130 BYN/месяц</price>
+                </club>
+            </clubs>
+        </sport>
+    </category>
+
+    <category id="game" name="Игровые виды спорта" icon="">
+        <sport id="basketball" name="Баскетбол">
+            <description>Командная игра с мячом, цель которого забросить мяч в корзину соперника</description>
+            <clubs>
+                <club>
+                    <name>СК «Минск-2006»</name>
+                    <city>г. Минск</city>
+                    <address>ул. Притыцкого 27</address>
+                    <phone>+375 (17) 444-55-66</phone>
+                    <description>Баскетбольная школа, команды разного уровня.</description>
+                    <ageGroup>от 6 лет</ageGroup>
+                    <price>160 BYN/месяц</price>
+                </club>
+                <club>
+                    <name>Баскет-холл</name>
+                    <city>г. Гомель</city>
+                    <address>пр. Октября 45</address>
+                    <phone>+375 (232) 55-66-77</phone>
+                    <description>Тренировки для детей и взрослых.</description>
+                    <ageGroup>от 7 лет</ageGroup>
+                    <price>140 BYN/месяц</price>
+                </club>
+                <club>
+                    <name>ДЮСШ №3</name>
+                    <city>г. Витебск</city>
+                    <address>ул. Чкалова 12</address>
+                    <phone>+375 (212) 22-33-44</phone>
+                    <description>Подготовка юных баскетболистов.</description>
+                    <ageGroup>от 5 лет</ageGroup>
+                    <price>100 BYN/месяц</price>
+                </club>
+            </clubs>
+        </sport>
+        
+        <sport id="volleyball" name="Волейбол">
+            <description>Командный вид спорта с мячом, где необходимо перебросить мяч на сторону соперника</description>
+            <clubs>
+                <club>
+                    <name>ВК «Шахтер»</name>
+                    <city>г. Минск</city>
+                    <address>ул. Плеханова 5</address>
+                    <phone>+375 (17) 555-66-77</phone>
+                    <description>Волейбольная школа, мужские и женские команды.</description>
+                    <ageGroup>от 7 лет</ageGroup>
+                    <price>160 BYN/месяц</price>
+                </club>
+                <club>
+                    <name>ВК «Западный Буг»</name>
+                    <city>г. Брест</city>
+                    <address>ул. Ленина 66</address>
+                    <phone>+375 (162) 88-99-00</phone>
+                    <description>Любительские и профессиональные группы.</description>
+                    <ageGroup>от 8 лет</ageGroup>
+                    <price>140 BYN/месяц</price>
+                </club>
+                <club>
+                    <name>СДЮШОР по волейболу</name>
+                    <city>г. Гомель</city>
+                    <address>ул. Пушкина 8</address>
+                    <phone>+375 (232) 77-88-99</phone>
+                    <description>Специализированная школа.</description>
+                    <ageGroup>от 6 лет</ageGroup>
+                    <price>180 BYN/месяц</price>
+                </club>
+            </clubs>
+        </sport>
+        
+        <sport id="tennis" name="Теннис">
+            <description>Спортивная игра с мячом и ракетками на специальном корте</description>
+            <clubs>
+                <club>
+                    <name>Теннисный центр</name>
+                    <city>г. Минск</city>
+                    <address>ул. Сурганова 2а</address>
+                    <phone>+375 (17) 666-77-88</phone>
+                    <description>Корты с покрытием, школа тенниса.</description>
+                    <ageGroup>от 5 лет</ageGroup>
+                    <price>200 BYN/месяц</price>
+                </club>
+                <club>
+                    <name>ТК «Сетка»</name>
+                    <city>г. Гродно</city>
+                    <address>ул. Поповича 12</address>
+                    <phone>+375 (152) 99-00-11</phone>
+                    <description>Любительский теннис, турниры.</description>
+                    <ageGroup>от 6 лет</ageGroup>
+                    <price>150 BYN/месяц</price>
+                </club>
+                <club>
+                    <name>Теннис-клуб</name>
+                    <city>г. Витебск</city>
+                    <address>ул. Гагарина 50</address>
+                    <phone>+375 (212) 44-55-66</phone>
+                    <description>Групповые и индивидуальные занятия.</description>
+                    <ageGroup>от 6 лет</ageGroup>
+                    <price>170 BYN/месяц</price>
+                </club>
+            </clubs>
+        </sport>
+    </category>
+
+</sports>

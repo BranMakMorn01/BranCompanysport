@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Клубы по видам спорта | BranCompany</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="club.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo" onclick="location.href='index.html'">BRAN<span>COMPANY</span></div>
+        <div class="nav-links">
+            <a href="index.html">Главная</a>
+            <a href="sections.html">Секции</a>
+            <a href="about.html">О нас</a>
+            <a href="contacts.html">Контакты</a>
+        </div>
+    </nav>
+
+    <div class="page">
+        <h1> Спортивные клубы Беларуси</h1>
+        <div class="breadcrumb">
+            <a href="index.html">Главная</a> / <a href="sections.html">Секции</a> / Клубы
+        </div>
+
+        <div id="categoriesContainer">
+            <div class="loading"> Загрузка данных из XML... </div>
+        </div>
+
+        <a href="sections.html" class="back-btn">← Назад к секциям</a>
+    </div>
+
+    <footer>
+        <p>© 2026 BranCompany — Помогаем найти лучшие спортивные секции в Беларуси</p>
+    </footer>
+
+   <script src="club.js">
+</script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!ELEMENT sports (categories)>
+<!ATTLIST sports
+    version CDATA #REQUIRED
+    date CDATA #REQUIRED>
+
+<!ELEMENT categories (category*)>
+<!ELEMENT category (sport*)>
+<!ATTLIST category
+    id ID #REQUIRED
+    name CDATA #REQUIRED
+    icon CDATA #IMPLIED>
+
+<!ELEMENT sport (description, clubs)>
+<!ATTLIST sport
+    id ID #REQUIRED
+    name CDATA #REQUIRED>
+
+<!ELEMENT description (#PCDATA)>
+<!ELEMENT clubs (club*)>
+<!ELEMENT club (name, city, address, phone, description, ageGroup, price)>
+<!ELEMENT name (#PCDATA)>
+<!ELEMENT city (#PCDATA)>
+<!ELEMENT address (#PCDATA)>
+<!ELEMENT phone (#PCDATA)>
+<!ELEMENT ageGroup (#PCDATA)>
+<!ELEMENT price (#PCDATA)>
